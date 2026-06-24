@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  .slide {
+    width: 1080px;
+    height: 1350px;
+    background: #f8f8ff;
+    font-family: 'Montserrat', sans-serif;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* ─── SLIDE 1 ─── */
+  .s1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 90px 96px 80px;
+  }
+  .s1-top {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .s1-brand {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #9d0910;
+    text-transform: uppercase;
+    margin-bottom: 72px;
+  }
+  .s1-label {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    color: #3c3c3b;
+    text-transform: uppercase;
+    opacity: 0.45;
+    margin-bottom: 36px;
+  }
+  .s1-headline {
+    font-size: 96px;
+    font-weight: 800;
+    line-height: 1.0;
+    letter-spacing: -0.02em;
+    color: #3c3c3b;
+    text-transform: uppercase;
+  }
+  .s1-headline .red { color: #ed1c25; }
+  .s1-divider {
+    width: 56px;
+    height: 3px;
+    background: #ed1c25;
+    margin: 52px 0 36px;
+  }
+  .s1-sub {
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #3c3c3b;
+    opacity: 0.65;
+    max-width: 520px;
+    letter-spacing: 0.01em;
+  }
+  .s1-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .s1-counter {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #3c3c3b;
+    opacity: 0.25;
+    text-transform: uppercase;
+  }
+  .s1-cta {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: #060359;
+    text-transform: uppercase;
+    opacity: 0.55;
+  }
+  .s1-accent-bar {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 6px;
+    height: 100%;
+    background: #060359;
+  }
+
+  /* ─── SLIDES 2–6 ─── */
+  .list-slide {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 90px 96px 80px;
+  }
+  .ls-top { display: flex; flex-direction: column; }
+  .ls-brand {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #9d0910;
+    text-transform: uppercase;
+    margin-bottom: 88px;
+  }
+  .ls-number {
+    font-size: 72px;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    color: #3c3c3b;
+    opacity: 0.07;
+    line-height: 1;
+    margin-bottom: -16px;
+  }
+  .ls-headline {
+    font-size: 82px;
+    font-weight: 800;
+    line-height: 1.0;
+    letter-spacing: -0.02em;
+    color: #3c3c3b;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .ls-headline.red-word { color: #ed1c25; }
+  .ls-subword {
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #3c3c3b;
+    opacity: 0.55;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 56px;
+    letter-spacing: 0.01em;
+  }
+  .ls-divider {
+    width: 48px;
+    height: 2px;
+    background: #ed1c25;
+    margin-bottom: 36px;
+  }
+  .ls-support {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #3c3c3b;
+    opacity: 0.62;
+    max-width: 560px;
+    letter-spacing: 0.005em;
+  }
+  .ls-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .ls-counter {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #3c3c3b;
+    opacity: 0.2;
+    text-transform: uppercase;
+  }
+  .ls-tag {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #060359;
+    text-transform: uppercase;
+    opacity: 0.45;
+  }
+
+  /* ─── SLIDE 7 (hero) ─── */
+  .s7 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 90px 96px 80px;
+    background: #060359;
+  }
+  .s7-brand {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #ed1c25;
+    text-transform: uppercase;
+  }
+  .s7-middle { display: flex; flex-direction: column; }
+  .s7-eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #f8f8ff;
+    text-transform: uppercase;
+    opacity: 0.35;
+    margin-bottom: 36px;
+  }
+  .s7-headline {
+    font-size: 74px;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: #f8f8ff;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .s7-headline .red { color: #ed1c25; }
+  .s7-flow {
+    font-size: 28px;
+    font-weight: 300;
+    line-height: 1.55;
+    color: #f8f8ff;
+    opacity: 0.55;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 60px;
+    max-width: 600px;
+  }
+  .s7-divider {
+    width: 48px;
+    height: 2px;
+    background: #ed1c25;
+    margin-bottom: 40px;
+  }
+  .s7-support {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #f8f8ff;
+    opacity: 0.55;
+    max-width: 560px;
+  }
+  .s7-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .s7-counter {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #f8f8ff;
+    opacity: 0.2;
+    text-transform: uppercase;
+  }
+  .s7-cta {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #ed1c25;
+    text-transform: uppercase;
+    opacity: 0.8;
+  }
+
+  /* ─── SLIDE 8 (CTA) ─── */
+  .s8 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 90px 96px 80px;
+  }
+  .s8-brand {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #9d0910;
+    text-transform: uppercase;
+  }
+  .s8-middle { display: flex; flex-direction: column; }
+  .s8-action {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #3c3c3b;
+    text-transform: uppercase;
+    opacity: 0.35;
+    margin-bottom: 40px;
+  }
+  .s8-cta-word {
+    font-size: 100px;
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+    color: #ed1c25;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .s8-instruction {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.55;
+    color: #3c3c3b;
+    opacity: 0.7;
+    max-width: 560px;
+    margin-bottom: 64px;
+  }
+  .s8-divider {
+    width: 48px;
+    height: 2px;
+    background: #060359;
+    margin-bottom: 40px;
+  }
+  .s8-question-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #060359;
+    text-transform: uppercase;
+    opacity: 0.5;
+    margin-bottom: 16px;
+  }
+  .s8-question {
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #3c3c3b;
+    max-width: 600px;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+  }
+  .s8-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .s8-counter {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #3c3c3b;
+    opacity: 0.2;
+    text-transform: uppercase;
+  }
+  .s8-brian {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #060359;
+    text-transform: uppercase;
+    opacity: 0.45;
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 1 — Cover
+══════════════════════════════════════════ -->
+<div class="slide s1" data-document-role="page" data-label="Slide 1 — Cover">
+  <div class="s1-top">
+    <div class="s1-brand">Ready Aim Climb</div>
+    <div class="s1-label">Leadership Clarity</div>
+    <div class="s1-headline">
+      THE<br>
+      <span class="red">DECISIONS</span><br>
+      YOUR TEAM<br>
+      STILL BRINGS<br>
+      TO YOU
+    </div>
+    <div class="s1-divider"></div>
+    <div class="s1-sub">A quick way to find where the business still depends on you.</div>
+  </div>
+  <div class="s1-bottom">
+    <div class="s1-counter">01 — 08</div>
+    <div class="s1-cta">Swipe to see what's really happening →</div>
+  </div>
+  <div class="s1-accent-bar"></div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 2 — Approvals
+══════════════════════════════════════════ -->
+<div class="slide list-slide" data-document-role="page" data-label="Slide 2 — Approvals">
+  <div class="ls-top">
+    <div class="ls-brand">Ready Aim Climb</div>
+    <div class="ls-number">01</div>
+    <div class="ls-headline red-word" style="color:#ed1c25;">APPROVALS</div>
+    <div class="ls-subword">that should already be routine.</div>
+    <div class="ls-divider"></div>
+    <div class="ls-support">If everything still waits for you,<br>ownership hasn't moved.</div>
+  </div>
+  <div class="ls-bottom">
+    <div class="ls-counter">02 — 08</div>
+    <div class="ls-tag">The Decisions That Reveal the Gap</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 3 — Customer Issues
+══════════════════════════════════════════ -->
+<div class="slide list-slide" data-document-role="page" data-label="Slide 3 — Customer Issues">
+  <div class="ls-top">
+    <div class="ls-brand">Ready Aim Climb</div>
+    <div class="ls-number">02</div>
+    <div class="ls-headline" style="font-size:70px;">CUSTOMER<br>ISSUES</div>
+    <div class="ls-subword">everyone waits on.</div>
+    <div class="ls-divider"></div>
+    <div class="ls-support">When a customer problem appears,<br>who gets called?<br><br>The answer usually reveals<br>the bottleneck.</div>
+  </div>
+  <div class="ls-bottom">
+    <div class="ls-counter">03 — 08</div>
+    <div class="ls-tag">The Decisions That Reveal the Gap</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 4 — Priorities
+══════════════════════════════════════════ -->
+<div class="slide list-slide" data-document-role="page" data-label="Slide 4 — Priorities">
+  <div class="ls-top">
+    <div class="ls-brand">Ready Aim Climb</div>
+    <div class="ls-number">03</div>
+    <div class="ls-headline red-word" style="color:#ed1c25;">PRIORITIES</div>
+    <div class="ls-subword">that change when you walk in.</div>
+    <div class="ls-divider"></div>
+    <div class="ls-support">That's not alignment.<br>That's dependency.</div>
+  </div>
+  <div class="ls-bottom">
+    <div class="ls-counter">04 — 08</div>
+    <div class="ls-tag">The Decisions That Reveal the Gap</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 5 — Problems
+══════════════════════════════════════════ -->
+<div class="slide list-slide" data-document-role="page" data-label="Slide 5 — Problems">
+  <div class="ls-top">
+    <div class="ls-brand">Ready Aim Climb</div>
+    <div class="ls-number">04</div>
+    <div class="ls-headline">PROBLEMS</div>
+    <div class="ls-subword">they could solve without you.</div>
+    <div class="ls-divider"></div>
+    <div class="ls-support">Good teams don't need permission<br>for every decision.<br><br>They need clarity.</div>
+  </div>
+  <div class="ls-bottom">
+    <div class="ls-counter">05 — 08</div>
+    <div class="ls-tag">The Decisions That Reveal the Gap</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 6 — Hiring Decisions
+══════════════════════════════════════════ -->
+<div class="slide list-slide" data-document-role="page" data-label="Slide 6 — Hiring Decisions">
+  <div class="ls-top">
+    <div class="ls-brand">Ready Aim Climb</div>
+    <div class="ls-number">05</div>
+    <div class="ls-headline" style="font-size:72px; color:#ed1c25;">HIRING<br>DECISIONS</div>
+    <div class="ls-subword">nobody truly owns.</div>
+    <div class="ls-divider"></div>
+    <div class="ls-support">If nobody owns the decision,<br>the owner becomes the default.</div>
+  </div>
+  <div class="ls-bottom">
+    <div class="ls-counter">06 — 08</div>
+    <div class="ls-tag">The Decisions That Reveal the Gap</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 7 — The Insight (Dark, Hero)
+══════════════════════════════════════════ -->
+<div class="slide s7" data-document-role="page" data-label="Slide 7 — The Insight">
+  <div class="s7-brand">Ready Aim Climb</div>
+  <div class="s7-middle">
+    <div class="s7-eyebrow">The Hard Truth</div>
+    <div class="s7-headline">
+      <span class="red">EVERY</span><br>
+      DECISION<br>
+      THAT COMES<br>
+      BACK TO YOU
+    </div>
+    <div class="s7-flow">teaches the team who owns it.</div>
+    <div class="s7-divider"></div>
+    <div class="s7-support">If the answer is always you,<br>the business learns to wait.</div>
+  </div>
+  <div class="s7-bottom">
+    <div class="s7-counter">07 — 08</div>
+    <div class="s7-cta">One more slide →</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SLIDE 8 — CTA
+══════════════════════════════════════════ -->
+<div class="slide s8" data-document-role="page" data-label="Slide 8 — CTA">
+  <div class="s8-brand">Ready Aim Climb</div>
+  <div class="s8-middle">
+    <div class="s8-action">Take Action</div>
+    <div class="s8-cta-word">COM­MENT<br>CLARITY</div>
+    <div class="s8-instruction">if you want the questions we use<br>to identify the real bottleneck.</div>
+    <div class="s8-divider"></div>
+    <div class="s8-question-label">Start the conversation</div>
+    <div class="s8-question">What's the hardest thing your team<br>still can't decide without you?</div>
+  </div>
+  <div class="s8-bottom">
+    <div class="s8-counter">08 — 08</div>
+    <div class="s8-brian">Brian Alexander · Ready Aim Climb</div>
+  </div>
+</div>
+
+</body>
+</html>
